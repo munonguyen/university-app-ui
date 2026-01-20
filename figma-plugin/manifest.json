@@ -1,0 +1,13 @@
+{
+  "name": "HANU Design Auto Creator",
+  "id": "1234567890",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "permissions": [
+    "currentPage"
+  ],
+  "editorType": [
+    "figma"
+  ]
+}
